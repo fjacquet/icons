@@ -64,7 +64,9 @@
     "flatted": "^3.4.2",
     "@babel/core": "^7.29.6",
     "brace-expansion": "^2.1.2",
-    "vite": "^8.0.16"
+    "vite": "^8.0.16",
+    "glob": "^14.0.8",
+    "minimatch": "^11.0.10"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
